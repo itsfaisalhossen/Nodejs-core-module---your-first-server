@@ -1,0 +1,30 @@
+{
+  "name": "nodejs-core-module-and-your-first-server",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.ts",
+  "scripts": {
+    "dev": "tsx watch ./src/server.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/itsfaisalhossen/Nodejs-core-module---your-first-server.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/itsfaisalhossen/Nodejs-core-module---your-first-server/issues"
+  },
+  "homepage": "https://github.com/itsfaisalhossen/Nodejs-core-module---your-first-server#readme",
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "tsx": "^4.23.15"
+  }
+}
